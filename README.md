@@ -88,5 +88,4 @@ MediStock_Project/
 └── requirements.txt
 ```
 
-## Author
-Add your name, LinkedIn profile, and contact details here.
+
