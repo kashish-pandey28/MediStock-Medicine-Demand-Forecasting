@@ -1,0 +1,16 @@
+medicine_id,medicine_name,category,unit_price_inr,reference_stock_units,supplier,lead_time_days
+MED001,Paracetamol 500mg,Pain Relief,5.0,420,ABC Pharma,4
+MED002,Cetirizine 10mg,Allergy,3.5,180,HealthFirst,5
+MED003,Amoxicillin 500mg,Antibiotic,12.0,150,ABC Pharma,7
+MED004,ORS Sachet,Rehydration,18.0,260,CareMed,3
+MED005,Pantoprazole 40mg,Gastrointestinal,8.0,210,HealthFirst,5
+MED006,Azithromycin 500mg,Antibiotic,22.0,100,CareMed,8
+MED007,Vitamin C 500mg,Vitamins,4.0,300,Wellness Ltd,6
+MED008,Cough Syrup 100ml,Respiratory,35.0,140,Wellness Ltd,5
+MED009,Ibuprofen 400mg,Pain Relief,6.0,190,ABC Pharma,4
+MED010,Metformin 500mg,Diabetes,2.5,500,HealthFirst,6
+MED011,Amlodipine 5mg,Cardiovascular,3.0,350,CareMed,7
+MED012,Loratadine 10mg,Allergy,4.5,160,Wellness Ltd,5
+MED013,Omeprazole 20mg,Gastrointestinal,5.5,220,ABC Pharma,4
+MED014,Salbutamol Inhaler,Respiratory,85.0,90,CareMed,9
+MED015,Multivitamin Tablets,Vitamins,9.0,240,Wellness Ltd,6

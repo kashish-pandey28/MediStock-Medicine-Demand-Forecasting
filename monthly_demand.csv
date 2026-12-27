@@ -1,0 +1,451 @@
+month,medicine_id,medicine_name,category,units_sold,sales_value_inr
+2024-01,MED001,Paracetamol 500mg,Pain Relief,1245,6225.0
+2024-01,MED002,Cetirizine 10mg,Allergy,519,1816.5
+2024-01,MED003,Amoxicillin 500mg,Antibiotic,434,5208.0
+2024-01,MED004,ORS Sachet,Rehydration,772,13896.0
+2024-01,MED005,Pantoprazole 40mg,Gastrointestinal,594,4752.0
+2024-01,MED006,Azithromycin 500mg,Antibiotic,296,6512.0
+2024-01,MED007,Vitamin C 500mg,Vitamins,823,3292.0
+2024-01,MED008,Cough Syrup 100ml,Respiratory,535,18725.0
+2024-01,MED009,Ibuprofen 400mg,Pain Relief,595,3570.0
+2024-01,MED010,Metformin 500mg,Diabetes,1583,3957.5
+2024-01,MED011,Amlodipine 5mg,Cardiovascular,1013,3039.0
+2024-01,MED012,Loratadine 10mg,Allergy,473,2128.5
+2024-01,MED013,Omeprazole 20mg,Gastrointestinal,659,3624.5
+2024-01,MED014,Salbutamol Inhaler,Respiratory,372,31620.0
+2024-01,MED015,Multivitamin Tablets,Vitamins,657,5913.0
+2024-02,MED001,Paracetamol 500mg,Pain Relief,1199,5995.0
+2024-02,MED002,Cetirizine 10mg,Allergy,650,2275.0
+2024-02,MED003,Amoxicillin 500mg,Antibiotic,456,5472.0
+2024-02,MED004,ORS Sachet,Rehydration,787,14166.0
+2024-02,MED005,Pantoprazole 40mg,Gastrointestinal,670,5360.0
+2024-02,MED006,Azithromycin 500mg,Antibiotic,292,6424.0
+2024-02,MED007,Vitamin C 500mg,Vitamins,927,3708.0
+2024-02,MED008,Cough Syrup 100ml,Respiratory,434,15190.0
+2024-02,MED009,Ibuprofen 400mg,Pain Relief,574,3444.0
+2024-02,MED010,Metformin 500mg,Diabetes,1414,3535.0
+2024-02,MED011,Amlodipine 5mg,Cardiovascular,1182,3546.0
+2024-02,MED012,Loratadine 10mg,Allergy,629,2830.5
+2024-02,MED013,Omeprazole 20mg,Gastrointestinal,664,3652.0
+2024-02,MED014,Salbutamol Inhaler,Respiratory,279,23715.0
+2024-02,MED015,Multivitamin Tablets,Vitamins,726,6534.0
+2024-03,MED001,Paracetamol 500mg,Pain Relief,1524,7620.0
+2024-03,MED002,Cetirizine 10mg,Allergy,765,2677.5
+2024-03,MED003,Amoxicillin 500mg,Antibiotic,549,6588.0
+2024-03,MED004,ORS Sachet,Rehydration,972,17496.0
+2024-03,MED005,Pantoprazole 40mg,Gastrointestinal,780,6240.0
+2024-03,MED006,Azithromycin 500mg,Antibiotic,359,7898.0
+2024-03,MED007,Vitamin C 500mg,Vitamins,1131,4524.0
+2024-03,MED008,Cough Syrup 100ml,Respiratory,522,18270.0
+2024-03,MED009,Ibuprofen 400mg,Pain Relief,694,4164.0
+2024-03,MED010,Metformin 500mg,Diabetes,1787,4467.5
+2024-03,MED011,Amlodipine 5mg,Cardiovascular,1176,3528.0
+2024-03,MED012,Loratadine 10mg,Allergy,736,3312.0
+2024-03,MED013,Omeprazole 20mg,Gastrointestinal,767,4218.5
+2024-03,MED014,Salbutamol Inhaler,Respiratory,311,26435.0
+2024-03,MED015,Multivitamin Tablets,Vitamins,842,7578.0
+2024-04,MED001,Paracetamol 500mg,Pain Relief,1470,7350.0
+2024-04,MED002,Cetirizine 10mg,Allergy,825,2887.5
+2024-04,MED003,Amoxicillin 500mg,Antibiotic,543,6516.0
+2024-04,MED004,ORS Sachet,Rehydration,945,17010.0
+2024-04,MED005,Pantoprazole 40mg,Gastrointestinal,734,5872.0
+2024-04,MED006,Azithromycin 500mg,Antibiotic,369,8118.0
+2024-04,MED007,Vitamin C 500mg,Vitamins,1178,4712.0
+2024-04,MED008,Cough Syrup 100ml,Respiratory,489,17115.0
+2024-04,MED009,Ibuprofen 400mg,Pain Relief,717,4302.0
+2024-04,MED010,Metformin 500mg,Diabetes,1817,4542.5
+2024-04,MED011,Amlodipine 5mg,Cardiovascular,1213,3639.0
+2024-04,MED012,Loratadine 10mg,Allergy,783,3523.5
+2024-04,MED013,Omeprazole 20mg,Gastrointestinal,762,4191.0
+2024-04,MED014,Salbutamol Inhaler,Respiratory,320,27200.0
+2024-04,MED015,Multivitamin Tablets,Vitamins,861,7749.0
+2024-05,MED001,Paracetamol 500mg,Pain Relief,1623,8115.0
+2024-05,MED002,Cetirizine 10mg,Allergy,657,2299.5
+2024-05,MED003,Amoxicillin 500mg,Antibiotic,542,6504.0
+2024-05,MED004,ORS Sachet,Rehydration,949,17082.0
+2024-05,MED005,Pantoprazole 40mg,Gastrointestinal,750,6000.0
+2024-05,MED006,Azithromycin 500mg,Antibiotic,353,7766.0
+2024-05,MED007,Vitamin C 500mg,Vitamins,1122,4488.0
+2024-05,MED008,Cough Syrup 100ml,Respiratory,538,18830.0
+2024-05,MED009,Ibuprofen 400mg,Pain Relief,722,4332.0
+2024-05,MED010,Metformin 500mg,Diabetes,1867,4667.5
+2024-05,MED011,Amlodipine 5mg,Cardiovascular,1272,3816.0
+2024-05,MED012,Loratadine 10mg,Allergy,584,2628.0
+2024-05,MED013,Omeprazole 20mg,Gastrointestinal,795,4372.5
+2024-05,MED014,Salbutamol Inhaler,Respiratory,342,29070.0
+2024-05,MED015,Multivitamin Tablets,Vitamins,944,8496.0
+2024-06,MED001,Paracetamol 500mg,Pain Relief,1507,7535.0
+2024-06,MED002,Cetirizine 10mg,Allergy,625,2187.5
+2024-06,MED003,Amoxicillin 500mg,Antibiotic,516,6192.0
+2024-06,MED004,ORS Sachet,Rehydration,891,16038.0
+2024-06,MED005,Pantoprazole 40mg,Gastrointestinal,733,5864.0
+2024-06,MED006,Azithromycin 500mg,Antibiotic,319,7018.0
+2024-06,MED007,Vitamin C 500mg,Vitamins,1003,4012.0
+2024-06,MED008,Cough Syrup 100ml,Respiratory,641,22435.0
+2024-06,MED009,Ibuprofen 400mg,Pain Relief,614,3684.0
+2024-06,MED010,Metformin 500mg,Diabetes,1762,4405.0
+2024-06,MED011,Amlodipine 5mg,Cardiovascular,1190,3570.0
+2024-06,MED012,Loratadine 10mg,Allergy,611,2749.5
+2024-06,MED013,Omeprazole 20mg,Gastrointestinal,784,4312.0
+2024-06,MED014,Salbutamol Inhaler,Respiratory,427,36295.0
+2024-06,MED015,Multivitamin Tablets,Vitamins,826,7434.0
+2024-07,MED001,Paracetamol 500mg,Pain Relief,1407,7035.0
+2024-07,MED002,Cetirizine 10mg,Allergy,607,2124.5
+2024-07,MED003,Amoxicillin 500mg,Antibiotic,484,5808.0
+2024-07,MED004,ORS Sachet,Rehydration,865,15570.0
+2024-07,MED005,Pantoprazole 40mg,Gastrointestinal,669,5352.0
+2024-07,MED006,Azithromycin 500mg,Antibiotic,322,7084.0
+2024-07,MED007,Vitamin C 500mg,Vitamins,962,3848.0
+2024-07,MED008,Cough Syrup 100ml,Respiratory,649,22715.0
+2024-07,MED009,Ibuprofen 400mg,Pain Relief,614,3684.0
+2024-07,MED010,Metformin 500mg,Diabetes,1596,3990.0
+2024-07,MED011,Amlodipine 5mg,Cardiovascular,1163,3489.0
+2024-07,MED012,Loratadine 10mg,Allergy,529,2380.5
+2024-07,MED013,Omeprazole 20mg,Gastrointestinal,731,4020.5
+2024-07,MED014,Salbutamol Inhaler,Respiratory,420,35700.0
+2024-07,MED015,Multivitamin Tablets,Vitamins,821,7389.0
+2024-08,MED001,Paracetamol 500mg,Pain Relief,1224,6120.0
+2024-08,MED002,Cetirizine 10mg,Allergy,515,1802.5
+2024-08,MED003,Amoxicillin 500mg,Antibiotic,450,5400.0
+2024-08,MED004,ORS Sachet,Rehydration,780,14040.0
+2024-08,MED005,Pantoprazole 40mg,Gastrointestinal,591,4728.0
+2024-08,MED006,Azithromycin 500mg,Antibiotic,305,6710.0
+2024-08,MED007,Vitamin C 500mg,Vitamins,836,3344.0
+2024-08,MED008,Cough Syrup 100ml,Respiratory,528,18480.0
+2024-08,MED009,Ibuprofen 400mg,Pain Relief,540,3240.0
+2024-08,MED010,Metformin 500mg,Diabetes,1510,3775.0
+2024-08,MED011,Amlodipine 5mg,Cardiovascular,992,2976.0
+2024-08,MED012,Loratadine 10mg,Allergy,451,2029.5
+2024-08,MED013,Omeprazole 20mg,Gastrointestinal,673,3701.5
+2024-08,MED014,Salbutamol Inhaler,Respiratory,352,29920.0
+2024-08,MED015,Multivitamin Tablets,Vitamins,731,6579.0
+2024-09,MED001,Paracetamol 500mg,Pain Relief,1094,5470.0
+2024-09,MED002,Cetirizine 10mg,Allergy,512,1792.0
+2024-09,MED003,Amoxicillin 500mg,Antibiotic,390,4680.0
+2024-09,MED004,ORS Sachet,Rehydration,709,12762.0
+2024-09,MED005,Pantoprazole 40mg,Gastrointestinal,535,4280.0
+2024-09,MED006,Azithromycin 500mg,Antibiotic,248,5456.0
+2024-09,MED007,Vitamin C 500mg,Vitamins,765,3060.0
+2024-09,MED008,Cough Syrup 100ml,Respiratory,346,12110.0
+2024-09,MED009,Ibuprofen 400mg,Pain Relief,488,2928.0
+2024-09,MED010,Metformin 500mg,Diabetes,1334,3335.0
+2024-09,MED011,Amlodipine 5mg,Cardiovascular,887,2661.0
+2024-09,MED012,Loratadine 10mg,Allergy,406,1827.0
+2024-09,MED013,Omeprazole 20mg,Gastrointestinal,564,3102.0
+2024-09,MED014,Salbutamol Inhaler,Respiratory,222,18870.0
+2024-09,MED015,Multivitamin Tablets,Vitamins,628,5652.0
+2024-10,MED001,Paracetamol 500mg,Pain Relief,996,4980.0
+2024-10,MED002,Cetirizine 10mg,Allergy,434,1519.0
+2024-10,MED003,Amoxicillin 500mg,Antibiotic,370,4440.0
+2024-10,MED004,ORS Sachet,Rehydration,617,11106.0
+2024-10,MED005,Pantoprazole 40mg,Gastrointestinal,492,3936.0
+2024-10,MED006,Azithromycin 500mg,Antibiotic,247,5434.0
+2024-10,MED007,Vitamin C 500mg,Vitamins,705,2820.0
+2024-10,MED008,Cough Syrup 100ml,Respiratory,335,11725.0
+2024-10,MED009,Ibuprofen 400mg,Pain Relief,470,2820.0
+2024-10,MED010,Metformin 500mg,Diabetes,1254,3135.0
+2024-10,MED011,Amlodipine 5mg,Cardiovascular,889,2667.0
+2024-10,MED012,Loratadine 10mg,Allergy,415,1867.5
+2024-10,MED013,Omeprazole 20mg,Gastrointestinal,577,3173.5
+2024-10,MED014,Salbutamol Inhaler,Respiratory,225,19125.0
+2024-10,MED015,Multivitamin Tablets,Vitamins,606,5454.0
+2024-11,MED001,Paracetamol 500mg,Pain Relief,991,4955.0
+2024-11,MED002,Cetirizine 10mg,Allergy,407,1424.5
+2024-11,MED003,Amoxicillin 500mg,Antibiotic,376,4512.0
+2024-11,MED004,ORS Sachet,Rehydration,638,11484.0
+2024-11,MED005,Pantoprazole 40mg,Gastrointestinal,520,4160.0
+2024-11,MED006,Azithromycin 500mg,Antibiotic,261,5742.0
+2024-11,MED007,Vitamin C 500mg,Vitamins,689,2756.0
+2024-11,MED008,Cough Syrup 100ml,Respiratory,338,11830.0
+2024-11,MED009,Ibuprofen 400mg,Pain Relief,454,2724.0
+2024-11,MED010,Metformin 500mg,Diabetes,1255,3137.5
+2024-11,MED011,Amlodipine 5mg,Cardiovascular,832,2496.0
+2024-11,MED012,Loratadine 10mg,Allergy,395,1777.5
+2024-11,MED013,Omeprazole 20mg,Gastrointestinal,560,3080.0
+2024-11,MED014,Salbutamol Inhaler,Respiratory,210,17850.0
+2024-11,MED015,Multivitamin Tablets,Vitamins,558,5022.0
+2024-12,MED001,Paracetamol 500mg,Pain Relief,1155,5775.0
+2024-12,MED002,Cetirizine 10mg,Allergy,521,1823.5
+2024-12,MED003,Amoxicillin 500mg,Antibiotic,417,5004.0
+2024-12,MED004,ORS Sachet,Rehydration,728,13104.0
+2024-12,MED005,Pantoprazole 40mg,Gastrointestinal,560,4480.0
+2024-12,MED006,Azithromycin 500mg,Antibiotic,282,6204.0
+2024-12,MED007,Vitamin C 500mg,Vitamins,875,3500.0
+2024-12,MED008,Cough Syrup 100ml,Respiratory,537,18795.0
+2024-12,MED009,Ibuprofen 400mg,Pain Relief,502,3012.0
+2024-12,MED010,Metformin 500mg,Diabetes,1413,3532.5
+2024-12,MED011,Amlodipine 5mg,Cardiovascular,953,2859.0
+2024-12,MED012,Loratadine 10mg,Allergy,420,1890.0
+2024-12,MED013,Omeprazole 20mg,Gastrointestinal,584,3212.0
+2024-12,MED014,Salbutamol Inhaler,Respiratory,325,27625.0
+2024-12,MED015,Multivitamin Tablets,Vitamins,651,5859.0
+2025-01,MED001,Paracetamol 500mg,Pain Relief,1287,6435.0
+2025-01,MED002,Cetirizine 10mg,Allergy,573,2005.5
+2025-01,MED003,Amoxicillin 500mg,Antibiotic,445,5340.0
+2025-01,MED004,ORS Sachet,Rehydration,789,14202.0
+2025-01,MED005,Pantoprazole 40mg,Gastrointestinal,623,4984.0
+2025-01,MED006,Azithromycin 500mg,Antibiotic,305,6710.0
+2025-01,MED007,Vitamin C 500mg,Vitamins,955,3820.0
+2025-01,MED008,Cough Syrup 100ml,Respiratory,596,20860.0
+2025-01,MED009,Ibuprofen 400mg,Pain Relief,594,3564.0
+2025-01,MED010,Metformin 500mg,Diabetes,1624,4060.0
+2025-01,MED011,Amlodipine 5mg,Cardiovascular,1078,3234.0
+2025-01,MED012,Loratadine 10mg,Allergy,470,2115.0
+2025-01,MED013,Omeprazole 20mg,Gastrointestinal,669,3679.5
+2025-01,MED014,Salbutamol Inhaler,Respiratory,350,29750.0
+2025-01,MED015,Multivitamin Tablets,Vitamins,732,6588.0
+2025-02,MED001,Paracetamol 500mg,Pain Relief,1287,6435.0
+2025-02,MED002,Cetirizine 10mg,Allergy,697,2439.5
+2025-02,MED003,Amoxicillin 500mg,Antibiotic,436,5232.0
+2025-02,MED004,ORS Sachet,Rehydration,841,15138.0
+2025-02,MED005,Pantoprazole 40mg,Gastrointestinal,615,4920.0
+2025-02,MED006,Azithromycin 500mg,Antibiotic,303,6666.0
+2025-02,MED007,Vitamin C 500mg,Vitamins,860,3440.0
+2025-02,MED008,Cough Syrup 100ml,Respiratory,432,15120.0
+2025-02,MED009,Ibuprofen 400mg,Pain Relief,557,3342.0
+2025-02,MED010,Metformin 500mg,Diabetes,1525,3812.5
+2025-02,MED011,Amlodipine 5mg,Cardiovascular,1130,3390.0
+2025-02,MED012,Loratadine 10mg,Allergy,632,2844.0
+2025-02,MED013,Omeprazole 20mg,Gastrointestinal,684,3762.0
+2025-02,MED014,Salbutamol Inhaler,Respiratory,289,24565.0
+2025-02,MED015,Multivitamin Tablets,Vitamins,733,6597.0
+2025-03,MED001,Paracetamol 500mg,Pain Relief,1535,7675.0
+2025-03,MED002,Cetirizine 10mg,Allergy,819,2866.5
+2025-03,MED003,Amoxicillin 500mg,Antibiotic,533,6396.0
+2025-03,MED004,ORS Sachet,Rehydration,996,17928.0
+2025-03,MED005,Pantoprazole 40mg,Gastrointestinal,824,6592.0
+2025-03,MED006,Azithromycin 500mg,Antibiotic,363,7986.0
+2025-03,MED007,Vitamin C 500mg,Vitamins,1108,4432.0
+2025-03,MED008,Cough Syrup 100ml,Respiratory,516,18060.0
+2025-03,MED009,Ibuprofen 400mg,Pain Relief,688,4128.0
+2025-03,MED010,Metformin 500mg,Diabetes,1860,4650.0
+2025-03,MED011,Amlodipine 5mg,Cardiovascular,1323,3969.0
+2025-03,MED012,Loratadine 10mg,Allergy,719,3235.5
+2025-03,MED013,Omeprazole 20mg,Gastrointestinal,767,4218.5
+2025-03,MED014,Salbutamol Inhaler,Respiratory,319,27115.0
+2025-03,MED015,Multivitamin Tablets,Vitamins,903,8127.0
+2025-04,MED001,Paracetamol 500mg,Pain Relief,1589,7945.0
+2025-04,MED002,Cetirizine 10mg,Allergy,806,2821.0
+2025-04,MED003,Amoxicillin 500mg,Antibiotic,582,6984.0
+2025-04,MED004,ORS Sachet,Rehydration,1047,18846.0
+2025-04,MED005,Pantoprazole 40mg,Gastrointestinal,797,6376.0
+2025-04,MED006,Azithromycin 500mg,Antibiotic,369,8118.0
+2025-04,MED007,Vitamin C 500mg,Vitamins,1118,4472.0
+2025-04,MED008,Cough Syrup 100ml,Respiratory,515,18025.0
+2025-04,MED009,Ibuprofen 400mg,Pain Relief,732,4392.0
+2025-04,MED010,Metformin 500mg,Diabetes,2028,5070.0
+2025-04,MED011,Amlodipine 5mg,Cardiovascular,1325,3975.0
+2025-04,MED012,Loratadine 10mg,Allergy,756,3402.0
+2025-04,MED013,Omeprazole 20mg,Gastrointestinal,829,4559.5
+2025-04,MED014,Salbutamol Inhaler,Respiratory,372,31620.0
+2025-04,MED015,Multivitamin Tablets,Vitamins,909,8181.0
+2025-05,MED001,Paracetamol 500mg,Pain Relief,1676,8380.0
+2025-05,MED002,Cetirizine 10mg,Allergy,718,2513.0
+2025-05,MED003,Amoxicillin 500mg,Antibiotic,592,7104.0
+2025-05,MED004,ORS Sachet,Rehydration,1005,18090.0
+2025-05,MED005,Pantoprazole 40mg,Gastrointestinal,831,6648.0
+2025-05,MED006,Azithromycin 500mg,Antibiotic,394,8668.0
+2025-05,MED007,Vitamin C 500mg,Vitamins,1170,4680.0
+2025-05,MED008,Cough Syrup 100ml,Respiratory,521,18235.0
+2025-05,MED009,Ibuprofen 400mg,Pain Relief,765,4590.0
+2025-05,MED010,Metformin 500mg,Diabetes,1930,4825.0
+2025-05,MED011,Amlodipine 5mg,Cardiovascular,1375,4125.0
+2025-05,MED012,Loratadine 10mg,Allergy,649,2920.5
+2025-05,MED013,Omeprazole 20mg,Gastrointestinal,843,4636.5
+2025-05,MED014,Salbutamol Inhaler,Respiratory,349,29665.0
+2025-05,MED015,Multivitamin Tablets,Vitamins,955,8595.0
+2025-06,MED001,Paracetamol 500mg,Pain Relief,1478,7390.0
+2025-06,MED002,Cetirizine 10mg,Allergy,695,2432.5
+2025-06,MED003,Amoxicillin 500mg,Antibiotic,529,6348.0
+2025-06,MED004,ORS Sachet,Rehydration,988,17784.0
+2025-06,MED005,Pantoprazole 40mg,Gastrointestinal,773,6184.0
+2025-06,MED006,Azithromycin 500mg,Antibiotic,341,7502.0
+2025-06,MED007,Vitamin C 500mg,Vitamins,1097,4388.0
+2025-06,MED008,Cough Syrup 100ml,Respiratory,681,23835.0
+2025-06,MED009,Ibuprofen 400mg,Pain Relief,686,4116.0
+2025-06,MED010,Metformin 500mg,Diabetes,1818,4545.0
+2025-06,MED011,Amlodipine 5mg,Cardiovascular,1200,3600.0
+2025-06,MED012,Loratadine 10mg,Allergy,586,2637.0
+2025-06,MED013,Omeprazole 20mg,Gastrointestinal,768,4224.0
+2025-06,MED014,Salbutamol Inhaler,Respiratory,433,36805.0
+2025-06,MED015,Multivitamin Tablets,Vitamins,920,8280.0
+2025-07,MED001,Paracetamol 500mg,Pain Relief,1430,7150.0
+2025-07,MED002,Cetirizine 10mg,Allergy,646,2261.0
+2025-07,MED003,Amoxicillin 500mg,Antibiotic,535,6420.0
+2025-07,MED004,ORS Sachet,Rehydration,896,16128.0
+2025-07,MED005,Pantoprazole 40mg,Gastrointestinal,742,5936.0
+2025-07,MED006,Azithromycin 500mg,Antibiotic,349,7678.0
+2025-07,MED007,Vitamin C 500mg,Vitamins,1046,4184.0
+2025-07,MED008,Cough Syrup 100ml,Respiratory,664,23240.0
+2025-07,MED009,Ibuprofen 400mg,Pain Relief,656,3936.0
+2025-07,MED010,Metformin 500mg,Diabetes,1661,4152.5
+2025-07,MED011,Amlodipine 5mg,Cardiovascular,1283,3849.0
+2025-07,MED012,Loratadine 10mg,Allergy,538,2421.0
+2025-07,MED013,Omeprazole 20mg,Gastrointestinal,761,4185.5
+2025-07,MED014,Salbutamol Inhaler,Respiratory,399,33915.0
+2025-07,MED015,Multivitamin Tablets,Vitamins,838,7542.0
+2025-08,MED001,Paracetamol 500mg,Pain Relief,1289,6445.0
+2025-08,MED002,Cetirizine 10mg,Allergy,587,2054.5
+2025-08,MED003,Amoxicillin 500mg,Antibiotic,453,5436.0
+2025-08,MED004,ORS Sachet,Rehydration,790,14220.0
+2025-08,MED005,Pantoprazole 40mg,Gastrointestinal,662,5296.0
+2025-08,MED006,Azithromycin 500mg,Antibiotic,292,6424.0
+2025-08,MED007,Vitamin C 500mg,Vitamins,896,3584.0
+2025-08,MED008,Cough Syrup 100ml,Respiratory,591,20685.0
+2025-08,MED009,Ibuprofen 400mg,Pain Relief,592,3552.0
+2025-08,MED010,Metformin 500mg,Diabetes,1596,3990.0
+2025-08,MED011,Amlodipine 5mg,Cardiovascular,1086,3258.0
+2025-08,MED012,Loratadine 10mg,Allergy,476,2142.0
+2025-08,MED013,Omeprazole 20mg,Gastrointestinal,689,3789.5
+2025-08,MED014,Salbutamol Inhaler,Respiratory,406,34510.0
+2025-08,MED015,Multivitamin Tablets,Vitamins,738,6642.0
+2025-09,MED001,Paracetamol 500mg,Pain Relief,1060,5300.0
+2025-09,MED002,Cetirizine 10mg,Allergy,470,1645.0
+2025-09,MED003,Amoxicillin 500mg,Antibiotic,400,4800.0
+2025-09,MED004,ORS Sachet,Rehydration,698,12564.0
+2025-09,MED005,Pantoprazole 40mg,Gastrointestinal,584,4672.0
+2025-09,MED006,Azithromycin 500mg,Antibiotic,272,5984.0
+2025-09,MED007,Vitamin C 500mg,Vitamins,833,3332.0
+2025-09,MED008,Cough Syrup 100ml,Respiratory,376,13160.0
+2025-09,MED009,Ibuprofen 400mg,Pain Relief,508,3048.0
+2025-09,MED010,Metformin 500mg,Diabetes,1332,3330.0
+2025-09,MED011,Amlodipine 5mg,Cardiovascular,960,2880.0
+2025-09,MED012,Loratadine 10mg,Allergy,441,1984.5
+2025-09,MED013,Omeprazole 20mg,Gastrointestinal,607,3338.5
+2025-09,MED014,Salbutamol Inhaler,Respiratory,233,19805.0
+2025-09,MED015,Multivitamin Tablets,Vitamins,626,5634.0
+2025-10,MED001,Paracetamol 500mg,Pain Relief,1139,5695.0
+2025-10,MED002,Cetirizine 10mg,Allergy,487,1704.5
+2025-10,MED003,Amoxicillin 500mg,Antibiotic,394,4728.0
+2025-10,MED004,ORS Sachet,Rehydration,673,12114.0
+2025-10,MED005,Pantoprazole 40mg,Gastrointestinal,537,4296.0
+2025-10,MED006,Azithromycin 500mg,Antibiotic,259,5698.0
+2025-10,MED007,Vitamin C 500mg,Vitamins,804,3216.0
+2025-10,MED008,Cough Syrup 100ml,Respiratory,401,14035.0
+2025-10,MED009,Ibuprofen 400mg,Pain Relief,485,2910.0
+2025-10,MED010,Metformin 500mg,Diabetes,1326,3315.0
+2025-10,MED011,Amlodipine 5mg,Cardiovascular,934,2802.0
+2025-10,MED012,Loratadine 10mg,Allergy,409,1840.5
+2025-10,MED013,Omeprazole 20mg,Gastrointestinal,550,3025.0
+2025-10,MED014,Salbutamol Inhaler,Respiratory,242,20570.0
+2025-10,MED015,Multivitamin Tablets,Vitamins,638,5742.0
+2025-11,MED001,Paracetamol 500mg,Pain Relief,1083,5415.0
+2025-11,MED002,Cetirizine 10mg,Allergy,450,1575.0
+2025-11,MED003,Amoxicillin 500mg,Antibiotic,397,4764.0
+2025-11,MED004,ORS Sachet,Rehydration,656,11808.0
+2025-11,MED005,Pantoprazole 40mg,Gastrointestinal,507,4056.0
+2025-11,MED006,Azithromycin 500mg,Antibiotic,247,5434.0
+2025-11,MED007,Vitamin C 500mg,Vitamins,712,2848.0
+2025-11,MED008,Cough Syrup 100ml,Respiratory,337,11795.0
+2025-11,MED009,Ibuprofen 400mg,Pain Relief,471,2826.0
+2025-11,MED010,Metformin 500mg,Diabetes,1381,3452.5
+2025-11,MED011,Amlodipine 5mg,Cardiovascular,857,2571.0
+2025-11,MED012,Loratadine 10mg,Allergy,408,1836.0
+2025-11,MED013,Omeprazole 20mg,Gastrointestinal,576,3168.0
+2025-11,MED014,Salbutamol Inhaler,Respiratory,208,17680.0
+2025-11,MED015,Multivitamin Tablets,Vitamins,572,5148.0
+2025-12,MED001,Paracetamol 500mg,Pain Relief,1176,5880.0
+2025-12,MED002,Cetirizine 10mg,Allergy,495,1732.5
+2025-12,MED003,Amoxicillin 500mg,Antibiotic,384,4608.0
+2025-12,MED004,ORS Sachet,Rehydration,781,14058.0
+2025-12,MED005,Pantoprazole 40mg,Gastrointestinal,587,4696.0
+2025-12,MED006,Azithromycin 500mg,Antibiotic,273,6006.0
+2025-12,MED007,Vitamin C 500mg,Vitamins,827,3308.0
+2025-12,MED008,Cough Syrup 100ml,Respiratory,521,18235.0
+2025-12,MED009,Ibuprofen 400mg,Pain Relief,525,3150.0
+2025-12,MED010,Metformin 500mg,Diabetes,1419,3547.5
+2025-12,MED011,Amlodipine 5mg,Cardiovascular,998,2994.0
+2025-12,MED012,Loratadine 10mg,Allergy,480,2160.0
+2025-12,MED013,Omeprazole 20mg,Gastrointestinal,656,3608.0
+2025-12,MED014,Salbutamol Inhaler,Respiratory,355,30175.0
+2025-12,MED015,Multivitamin Tablets,Vitamins,666,5994.0
+2026-01,MED001,Paracetamol 500mg,Pain Relief,1250,6250.0
+2026-01,MED002,Cetirizine 10mg,Allergy,582,2037.0
+2026-01,MED003,Amoxicillin 500mg,Antibiotic,479,5748.0
+2026-01,MED004,ORS Sachet,Rehydration,821,14778.0
+2026-01,MED005,Pantoprazole 40mg,Gastrointestinal,677,5416.0
+2026-01,MED006,Azithromycin 500mg,Antibiotic,321,7062.0
+2026-01,MED007,Vitamin C 500mg,Vitamins,994,3976.0
+2026-01,MED008,Cough Syrup 100ml,Respiratory,571,19985.0
+2026-01,MED009,Ibuprofen 400mg,Pain Relief,613,3678.0
+2026-01,MED010,Metformin 500mg,Diabetes,1575,3937.5
+2026-01,MED011,Amlodipine 5mg,Cardiovascular,1060,3180.0
+2026-01,MED012,Loratadine 10mg,Allergy,491,2209.5
+2026-01,MED013,Omeprazole 20mg,Gastrointestinal,739,4064.5
+2026-01,MED014,Salbutamol Inhaler,Respiratory,386,32810.0
+2026-01,MED015,Multivitamin Tablets,Vitamins,805,7245.0
+2026-02,MED001,Paracetamol 500mg,Pain Relief,1273,6365.0
+2026-02,MED002,Cetirizine 10mg,Allergy,700,2450.0
+2026-02,MED003,Amoxicillin 500mg,Antibiotic,476,5712.0
+2026-02,MED004,ORS Sachet,Rehydration,811,14598.0
+2026-02,MED005,Pantoprazole 40mg,Gastrointestinal,672,5376.0
+2026-02,MED006,Azithromycin 500mg,Antibiotic,308,6776.0
+2026-02,MED007,Vitamin C 500mg,Vitamins,987,3948.0
+2026-02,MED008,Cough Syrup 100ml,Respiratory,439,15365.0
+2026-02,MED009,Ibuprofen 400mg,Pain Relief,602,3612.0
+2026-02,MED010,Metformin 500mg,Diabetes,1613,4032.5
+2026-02,MED011,Amlodipine 5mg,Cardiovascular,1129,3387.0
+2026-02,MED012,Loratadine 10mg,Allergy,628,2826.0
+2026-02,MED013,Omeprazole 20mg,Gastrointestinal,699,3844.5
+2026-02,MED014,Salbutamol Inhaler,Respiratory,286,24310.0
+2026-02,MED015,Multivitamin Tablets,Vitamins,742,6678.0
+2026-03,MED001,Paracetamol 500mg,Pain Relief,1540,7700.0
+2026-03,MED002,Cetirizine 10mg,Allergy,834,2919.0
+2026-03,MED003,Amoxicillin 500mg,Antibiotic,569,6828.0
+2026-03,MED004,ORS Sachet,Rehydration,992,17856.0
+2026-03,MED005,Pantoprazole 40mg,Gastrointestinal,841,6728.0
+2026-03,MED006,Azithromycin 500mg,Antibiotic,388,8536.0
+2026-03,MED007,Vitamin C 500mg,Vitamins,1148,4592.0
+2026-03,MED008,Cough Syrup 100ml,Respiratory,558,19530.0
+2026-03,MED009,Ibuprofen 400mg,Pain Relief,678,4068.0
+2026-03,MED010,Metformin 500mg,Diabetes,1865,4662.5
+2026-03,MED011,Amlodipine 5mg,Cardiovascular,1449,4347.0
+2026-03,MED012,Loratadine 10mg,Allergy,817,3676.5
+2026-03,MED013,Omeprazole 20mg,Gastrointestinal,928,5104.0
+2026-03,MED014,Salbutamol Inhaler,Respiratory,334,28390.0
+2026-03,MED015,Multivitamin Tablets,Vitamins,988,8892.0
+2026-04,MED001,Paracetamol 500mg,Pain Relief,1758,8790.0
+2026-04,MED002,Cetirizine 10mg,Allergy,911,3188.5
+2026-04,MED003,Amoxicillin 500mg,Antibiotic,579,6948.0
+2026-04,MED004,ORS Sachet,Rehydration,1046,18828.0
+2026-04,MED005,Pantoprazole 40mg,Gastrointestinal,837,6696.0
+2026-04,MED006,Azithromycin 500mg,Antibiotic,402,8844.0
+2026-04,MED007,Vitamin C 500mg,Vitamins,1157,4628.0
+2026-04,MED008,Cough Syrup 100ml,Respiratory,530,18550.0
+2026-04,MED009,Ibuprofen 400mg,Pain Relief,771,4626.0
+2026-04,MED010,Metformin 500mg,Diabetes,1952,4880.0
+2026-04,MED011,Amlodipine 5mg,Cardiovascular,1499,4497.0
+2026-04,MED012,Loratadine 10mg,Allergy,803,3613.5
+2026-04,MED013,Omeprazole 20mg,Gastrointestinal,877,4823.5
+2026-04,MED014,Salbutamol Inhaler,Respiratory,340,28900.0
+2026-04,MED015,Multivitamin Tablets,Vitamins,994,8946.0
+2026-05,MED001,Paracetamol 500mg,Pain Relief,1614,8070.0
+2026-05,MED002,Cetirizine 10mg,Allergy,756,2646.0
+2026-05,MED003,Amoxicillin 500mg,Antibiotic,644,7728.0
+2026-05,MED004,ORS Sachet,Rehydration,1069,19242.0
+2026-05,MED005,Pantoprazole 40mg,Gastrointestinal,853,6824.0
+2026-05,MED006,Azithromycin 500mg,Antibiotic,382,8404.0
+2026-05,MED007,Vitamin C 500mg,Vitamins,1176,4704.0
+2026-05,MED008,Cough Syrup 100ml,Respiratory,592,20720.0
+2026-05,MED009,Ibuprofen 400mg,Pain Relief,739,4434.0
+2026-05,MED010,Metformin 500mg,Diabetes,2034,5085.0
+2026-05,MED011,Amlodipine 5mg,Cardiovascular,1442,4326.0
+2026-05,MED012,Loratadine 10mg,Allergy,652,2934.0
+2026-05,MED013,Omeprazole 20mg,Gastrointestinal,892,4906.0
+2026-05,MED014,Salbutamol Inhaler,Respiratory,360,30600.0
+2026-05,MED015,Multivitamin Tablets,Vitamins,1028,9252.0
+2026-06,MED001,Paracetamol 500mg,Pain Relief,1639,8195.0
+2026-06,MED002,Cetirizine 10mg,Allergy,745,2607.5
+2026-06,MED003,Amoxicillin 500mg,Antibiotic,587,7044.0
+2026-06,MED004,ORS Sachet,Rehydration,1016,18288.0
+2026-06,MED005,Pantoprazole 40mg,Gastrointestinal,762,6096.0
+2026-06,MED006,Azithromycin 500mg,Antibiotic,361,7942.0
+2026-06,MED007,Vitamin C 500mg,Vitamins,1201,4804.0
+2026-06,MED008,Cough Syrup 100ml,Respiratory,701,24535.0
+2026-06,MED009,Ibuprofen 400mg,Pain Relief,711,4266.0
+2026-06,MED010,Metformin 500mg,Diabetes,1966,4915.0
+2026-06,MED011,Amlodipine 5mg,Cardiovascular,1410,4230.0
+2026-06,MED012,Loratadine 10mg,Allergy,608,2736.0
+2026-06,MED013,Omeprazole 20mg,Gastrointestinal,815,4482.5
+2026-06,MED014,Salbutamol Inhaler,Respiratory,463,39355.0
+2026-06,MED015,Multivitamin Tablets,Vitamins,914,8226.0
